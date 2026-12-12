@@ -24,5 +24,7 @@ grammers-session = { version = "0.11", default-features = false, features = ["se
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync"] }
 
 # a copy of grammers-client that keeps how the login code was delivered and can resend it (memrium/vendor/grammers-client)
+
+# a copy of grammers-client that keeps how the login code was delivered and can resend it (memrium/vendor/grammers-client)
 [patch.crates-io]
 grammers-client = { git = "https://github.com/Supchik22/memrium" }
